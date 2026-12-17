@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23202642'/%3E%3Cpath d='M9 17H31L20 37Z' fill='%23ffcf53'/%3E%3Ccircle cx='20' cy='13' r='10' fill='%23ff8075'/%3E%3Cpath d='M16 12V15M24 12V15' stroke='%23202642' stroke-width='3'/%3E%3C/svg%3E">
-<title>Gelato 107 · U dont worry sir</title>
+<title>ნაყინი</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#202642;--paper:#fff7e1;--red:#d6424f;--yellow:#ffcf53}
@@ -16,8 +16,8 @@ main{width:min(92vw,500px);width:min(92vw,calc((100svh - 207px)*.76),500px);min-
 header,section,footer,.brand,.group,.count{display:flex;align-items:center}
 header,section,footer{justify-content:space-between}
 header{margin:0 1px}
-.brand{font:900 16px/1 Consolas,"Courier New",monospace;letter-spacing:2px;color:var(--red);gap:7px}
-.brand mark{background:var(--red);padding:3px 4px 2px 6px;border-radius:3px;color:var(--paper)}
+.brand{font:900 18px/1.25 "Segoe UI",system-ui,sans-serif;color:var(--red);gap:6px}
+.brand svg{width:22px;height:30px}
 button{touch-action:manipulation;font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 button:focus-visible,canvas:focus-visible{outline:3px solid #427cce;outline-offset:4px}
 .group{gap:9px}
@@ -73,7 +73,7 @@ header{align-self:end}h1{align-self:end;font-size:clamp(20px,4.9vw,30px)}.machin
 </head>
 <body>
 <main>
-<header><div class="brand" lang="en">GELATO <mark>107</mark></div><div class="group">
+<header><div class="brand" lang="ka"><svg aria-hidden="true" viewBox="0 0 22 30" shape-rendering="crispEdges"><path fill="#202642" d="M3 12h16v4h-2v4h-2v4h-2v4H9v-4H7v-4H5v-4H3z"/><path fill="#ffb952" d="M5 14h12v2h-2v4h-2v4H9v-4H7v-4H5z"/><path fill="#202642" d="M1 8h2V5h2V3h3V1h6v2h3v2h2v3h2v6H1z"/><path fill="#ff827d" d="M3 10h2V6h2V5h2V3h4v2h2v1h2v4h2v2H3z"/><path fill="#202642" d="M7 7h2v3H7zm6 0h2v3h-2z"/></svg>ნაყინი</div><div class="group">
 <button class="tool" id="sound" type="button" aria-label="Turn on sound" title="Sound (M)" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M1 7h4l5-4v14l-5-4H1z"/><path id="muteGlyph" d="M12 7l6 6m0-6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
 <button class="tool" id="pause" type="button" aria-label="Pause" title="Pause (P)" disabled><svg viewBox="0 0 20 20"><path id="pauseGlyph" d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg></button>
 </div></header>
@@ -274,7 +274,7 @@ function reaction(){
  if(score===3)return banner('U dont worry sir',1.6,'reply');
  if(score===5)return banner('ok i dont worry sir',1.54);
  if(score===7)return banner('7 მიყვარს',1.8,'crown');
- if(score===107)return banner('GELATO 107 • ჩემპიონი!',2.2,'crown');
+ if(score===107)return banner('ჩემპიონი!',2.2,'crown');
  const k=Math.floor(score/7)-1;
  if(score%7===3){
   const i=(Math.floor(k/2)+run)%4;
